@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bestagent-ai/bestagent-vpn",
+  "title": "BestAgent VPN MCP",
+  "description": "Check Android app and domain routing, explain VPN errors and interpret anonymous usage counters.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bestagent-ai.com/mcp-servers/bestagent-vpn",
+  "icons": [
+    {
+      "src": "https://bestagent-ai.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bestagent-ai.com/vpn/mcp"
+    }
+  ]
+}
