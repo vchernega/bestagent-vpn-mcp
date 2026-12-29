@@ -1,5 +1,7 @@
 # BestAgent VPN MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vchernega-bestagent-vpn-mcp-d50af23c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vchernega-bestagent-vpn-mcp-d50af23c)
+
 Find the default route for a domain or Android app and interpret a connection problem. This repository contains the client configuration and a runnable test for the hosted, read-only MCP service.
 
 [Service page](https://bestagent-ai.com/mcp-servers/bestagent-vpn) · [Manifest](https://bestagent-ai.com/vpn/server.json) · [Health](https://bestagent-ai.com/vpn/health)
